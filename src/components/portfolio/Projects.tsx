@@ -9,6 +9,7 @@ const projects: Project[] = [
     website: "https://ucsr-project1.vercel.app/",
     code: "https://github.com/umachandra-30/SCT_WD_1",
   },
+  
   {
     title: "MediTrack",
     tech: ["React", "Express", "MongoDB"],

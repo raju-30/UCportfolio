@@ -43,7 +43,7 @@ export const Hero = () => {
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
           </button>
           <a
-            href="https://drive.google.com/file/d/1BOSaZ3dfHlYEv0HcISEvhd2jLxpn6oyV/view"
+            href="https://drive.google.com/file/d/1cw3hLx8YZX4WN5CAtRlNMiGIK6ltNuhA/view?usp=drive_link"
             target="_blank"
             rel="noreferrer noopener"
             className="btn-shine inline-flex items-center gap-2 rounded-full border border-secondary bg-transparent px-7 py-3 text-base text-secondary transition-all hover:bg-secondary hover:text-secondary-foreground hover:shadow-glow-secondary"

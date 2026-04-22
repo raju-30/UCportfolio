@@ -2,9 +2,10 @@ import { GraduationCap, Award } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 
 const education = [
-  { title: "SSC", school: "Sunshine High School", years: "2020 – 2021", score: "100%" },
-  { title: "Intermediate", school: "Narayana Junior College", years: "2021 – 2023", score: "96.1%" },
   { title: "B.Tech", school: "VVIT", years: "2023 – Present", score: "CGPA: 7.9" },
+  { title: "Intermediate", school: "Narayana Junior College", years: "2021 – 2023", score: "96.1%" },
+  { title: "SSC", school: "Sunshine High School", years: "2020 – 2021", score: "100%" },
+  
 ];
 
 const skills = ["HTML", "CSS", "JavaScript", "React", "Node.js", "SQL", "Git", "Vercel"];
@@ -21,10 +22,11 @@ const certificates = [
     link: "https://drive.google.com/file/d/1PRD6dv-QUV7JCANNlcUFyU9GoyICWqBP/view",
   },
   {
-    title: "Learn4Good",
+    title: "L4G",
     image: "https://res.cloudinary.com/dbo0t5d3t/image/upload/v1776749993/L4G_njzm9s.jpg",
     link: "https://drive.google.com/file/d/1eaRFOyWMtStUaeTEax6FuzLc-nOHz-5L/view",
   },
+  
 ];
 
 export const Journey = () => {
